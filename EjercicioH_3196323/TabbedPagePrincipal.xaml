@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<TabbedPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+            xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+            x:Class="EjercicioH_3196323.TabbedPagePrincipal"
+            Title="Mi TabbedPage"
+            BarBackgroundColor="MidnightBlue"
+            BarTextColor="White"
+            SelectedTabColor="Yellow"
+            UnselectedTabColor="LightGray">
+
+    <ContentPage Title="Inicio"
+                 IconImageSource="dotnet_bot.png">
+        <VerticalStackLayout Spacing="20" Padding="30" VerticalOptions="Center">
+            <Label Text="Pestaña 1 - Inicio"
+                   FontSize="28"
+                   HorizontalOptions="Center" />
+            <Label Text="Esta es la primera pestaña de la TabbedPage."
+                   HorizontalOptions="Center" />
+        </VerticalStackLayout>
+    </ContentPage>
+
+    <ContentPage Title="Perfil"
+                 IconImageSource="dotnet_bot.png">
+        <VerticalStackLayout Spacing="20" Padding="30" VerticalOptions="Center">
+            <Label Text="Pestaña 2 - Perfil"
+                   FontSize="28"
+                   HorizontalOptions="Center" />
+            <Label Text="Aqui iria la informacion del perfil."
+                   HorizontalOptions="Center" />
+        </VerticalStackLayout>
+    </ContentPage>
+
+    <ContentPage Title="Ajustes"
+                 IconImageSource="dotnet_bot.png">
+        <VerticalStackLayout Spacing="20" Padding="30" VerticalOptions="Center">
+            <Label Text="Pestaña 3 - Ajustes"
+                   FontSize="28"
+                   HorizontalOptions="Center" />
+            <Label Text="Opciones y configuracion de la app."
+                   HorizontalOptions="Center" />
+        </VerticalStackLayout>
+    </ContentPage>
+
+</TabbedPage>
